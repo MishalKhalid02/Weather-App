@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1 class="title">Weather App</h1>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Enter your location"
+          aria-label="City search"
+        />
+
+        <button id="searchBtn" aria-label="Search">🔍</button>
+      </div>
+
+      <!-- Weather Card -->
+      <div class="weather-card hidden" id="weatherCard">
+        <h2 class="city"></h2>
+
+        <img class="icon" alt="" />
+
+        <h1 class="temp"></h1>
+
+        <p class="desc"></p>
+
+        <div class="details">
+          <p class="humidity"></p>
+          <p class="wind"></p>
+        </div>
+      </div>
+
+      <!-- Error Message -->
+      <div class="error hidden" id="errorMsg">
+        City or Country does not exist
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
